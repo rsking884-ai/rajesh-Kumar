@@ -1,0 +1,6 @@
+{
+  "name": "Shree Balaji Electricals & Hardware",
+  "description": "Your trusted neighborhood hardware store and electrical supplies shop in Raj Nagar Extension, Ghaziabad. Offering quality plumbing, electrical products, paints, power tools, and fast local delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
